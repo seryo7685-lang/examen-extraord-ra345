@@ -20,7 +20,7 @@ public class CocheService {
     public Coche crearNuevoCoche(Coche coche) {
         
     	// Asignamos cilindada un valor negativo para probar la excepción
-    	coche.setCilindrada(-5);
+    	//coche.setCilindrada(-5);
 
     	if (coche.getCilindrada() == null || coche.getCilindrada() <= 0) {
             throw new IllegalArgumentException("Cilindrada debe ser mayor que 0");
@@ -33,7 +33,7 @@ public class CocheService {
         List<Coche> listaCoches = cocheDAO.obtenerCochesPorMarca(marca);
 
         // Simulamos el caso de lista vacía para probar la excepción
-        listaCoches=null;
+        //listaCoches=null;
         
         if (listaCoches == null || listaCoches.isEmpty()) {
             throw new RuntimeException("No hay miembros disponibles");
